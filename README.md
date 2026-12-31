@@ -1,6 +1,6 @@
-<a href="https://demoff.tech/"><img src="assets/banner.svg" width="100%" alt="Dmitrii Demidov, UX/UI Designer, iOS and Web. Milan, Italy"></a>
+<img src="assets/banner.svg" width="100%" alt="Dmitrii Demidov, UX/UI Designer, iOS and Web. Milan, Italy">
 
-**[Portfolio](https://demoff.tech/)** &nbsp;·&nbsp; **[CV (PDF)](https://demoff.tech/Dmitrii-Demidov-CV.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/dmitry-demidov/)** &nbsp;·&nbsp; **[Email](mailto:demidovdmitry07@gmail.com)**
+**[Email](mailto:demidovdmitry07@gmail.com)**
 
 I'm a UX/UI designer working on iOS and web, and I love things that are both beautiful and well thought out, down to the tiniest details. My favorite parts of the job are research, information architecture and design systems. I also prototype in working code.
 
@@ -29,11 +29,11 @@ I'm a UX/UI designer working on iOS and web, and I love things that are both bea
 <table>
   <tr>
     <td width="50%" valign="top"><b><a href="https://github.com/demoffsr/ReveriAI">Reveri</a></b> · iOS app<br>AI dream journal for iPhone and Apple Watch</td>
-    <td width="50%" valign="top"><b><a href="https://demoff.tech/projects">Moderation Dashboard</a></b> · Web dashboard<br>Shift results and next tasks for video moderators</td>
+    <td width="50%" valign="top"><b>Moderation Dashboard</b> · Web dashboard<br>Shift results and next tasks for video moderators</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><b><a href="https://demoff.tech/projects">FSense</a></b> · iOS app<br>Finds a flower for the person and the occasion</td>
-    <td width="50%" valign="top"><b><a href="https://demoff.tech/projects">Bound</a></b> · iOS app<br>Notes to close friends, in the color of your mood</td>
+    <td width="50%" valign="top"><b>FSense</b> · iOS app<br>Finds a flower for the person and the occasion</td>
+    <td width="50%" valign="top"><b>Bound</b> · iOS app<br>Notes to close friends, in the color of your mood</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><b><a href="https://github.com/demoffsr/vox">Vox</a></b> · macOS app<br>Translator and live subtitles in the menu bar</td>
@@ -44,5 +44,3 @@ I'm a UX/UI designer working on iOS and web, and I love things that are both bea
     <td width="50%" valign="top"><b><a href="https://github.com/demoffsr/assignment_04_domus">Tubus</a></b> · Website<br>Accordion-fold booklets you can unfold in the browser</td>
   </tr>
 </table>
-
-Case studies are on **[demoff.tech](https://demoff.tech/projects)**.
