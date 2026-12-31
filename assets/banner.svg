@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="t"><title id="t">Dmitrii Demidov, UX/UI Designer, iOS and Web. Milan, Italy</title>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Inter,Helvetica,Arial,sans-serif}path{fill:none;stroke-linecap:round}
 .t{animation:tw 7s ease-in-out infinite}.t1{animation-delay:-1.8s}.t2{animation-delay:-3.5s}.t3{animation-delay:-5.2s}
-.in{animation:in 2.6s cubic-bezier(.16,1,.3,1) backwards}.glow{animation:br 9s ease-in-out infinite}
+.in{animation:in 1.8s cubic-bezier(.16,1,.3,1) backwards}.glow{animation:br 9s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:1}50%{opacity:.55}}@keyframes br{0%,100%{opacity:.7}50%{opacity:1}}
-@keyframes in{from{opacity:0;transform:translate(var(--x),var(--y))}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+@keyframes in{from{opacity:.6;transform:translate(calc(var(--x)*.2),calc(var(--y)*.2))}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><radialGradient id="g"><stop offset="0" stop-color="#2b4470" stop-opacity=".65"/><stop offset=".5" stop-color="#16233c" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
 <filter id="b" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="14"/></filter><clipPath id="c"><rect width="1280" height="480" rx="20"/></clipPath></defs>
 <g clip-path="url(#c)"><rect width="1280" height="480" fill="#000"/><ellipse class="glow" cx="400" cy="240" rx="560" ry="240" fill="url(#g)"/><ellipse class="glow" cx="965" cy="230" rx="330" ry="290" fill="url(#g)"/>
