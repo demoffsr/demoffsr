@@ -24,13 +24,25 @@ I'm a UX/UI designer working on iOS and web, and I love things that are both bea
 
 **Education** · BA in Design, Domus Academy, Milan · 2026–2029 (in progress)
 
-## Things I've built
+## Projects
 
-<p align="center">
-  <a href="https://github.com/demoffsr/vox"><img src="assets/card-vox.svg" width="410" alt="Vox: translator and live subtitles for macOS. Swift, Claude API"></a>
-  <a href="https://github.com/demoffsr/ReveriAI"><img src="assets/card-reveri.svg" width="410" alt="Reveri: dream journal for iPhone and Apple Watch with voice recording and AI interpretation. SwiftUI"></a>
-  <a href="https://github.com/demoffsr/kind-with-ai"><img src="assets/card-kind.svg" width="410" alt="kind-with-ai: Claude Code plugin where a pixel pet keeps your kindness score"></a>
-  <a href="https://earth-events.vercel.app"><img src="assets/card-earth.svg" width="410" alt="Earth Events: 3D globe of live natural events from NASA data. JavaScript"></a>
-  <a href="https://github.com/demoffsr/assignment_04_domus"><img src="assets/card-tubus.svg" width="410" alt="Tubus: library of accordion-fold booklets you can unfold in the browser. JavaScript"></a>
-  <a href="https://demoff.tech/"><img src="assets/card-portfolio.svg" width="410" alt="demoff.tech: case studies and the rest of my work"></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top"><b><a href="https://github.com/demoffsr/ReveriAI">Reveri</a></b> · iOS app<br>AI dream journal for iPhone and Apple Watch</td>
+    <td width="50%" valign="top"><b><a href="https://demoff.tech/projects">Moderation Dashboard</a></b> · Web dashboard<br>Shift results and next tasks for video moderators</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b><a href="https://demoff.tech/projects">FSense</a></b> · iOS app<br>Finds a flower for the person and the occasion</td>
+    <td width="50%" valign="top"><b><a href="https://demoff.tech/projects">Bound</a></b> · iOS app<br>Notes to close friends, in the color of your mood</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b><a href="https://github.com/demoffsr/vox">Vox</a></b> · macOS app<br>Translator and live subtitles in the menu bar</td>
+    <td width="50%" valign="top"><b><a href="https://github.com/demoffsr/kind-with-ai">kind-with-ai</a></b> · Claude Code plugin<br>A pixel pet that keeps your kindness score</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b><a href="https://earth-events.vercel.app">Earth Events</a></b> · Website<br>3D globe of live natural events from NASA data</td>
+    <td width="50%" valign="top"><b><a href="https://github.com/demoffsr/assignment_04_domus">Tubus</a></b> · Website<br>Accordion-fold booklets you can unfold in the browser</td>
+  </tr>
+</table>
+
+Case studies are on **[demoff.tech](https://demoff.tech/projects)**.
